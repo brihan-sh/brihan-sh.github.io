@@ -1,0 +1,7 @@
+# Allowlist: send only what the image needs to the build context.
+*
+!index.html
+!styles.css
+!main.js
+!favicon.svg
+!nginx.conf
