@@ -6,6 +6,7 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 # Only the public site files are copied. When you add new files (for example
 # an assets/ folder), list them here and allow them in .dockerignore.
 COPY index.html styles.css main.js favicon.svg /usr/share/nginx/html/
+COPY arquitectura/ /usr/share/nginx/html/arquitectura/
 
 EXPOSE 8080
 
