@@ -7,6 +7,7 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 # an assets/ folder), list them here and allow them in .dockerignore.
 COPY index.html styles.css main.js favicon.svg /usr/share/nginx/html/
 COPY arquitectura/ /usr/share/nginx/html/arquitectura/
+COPY proyectos/ /usr/share/nginx/html/proyectos/
 
 EXPOSE 8080
 
