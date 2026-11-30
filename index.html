@@ -7,11 +7,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark">
   <title>Brihan Shuan Milla — Desarrollador y analista de datos</title>
   <meta name="description" content="Brihan Shuan Milla, desarrollador y analista de datos en Huaraz, Perú. Agentes de IA, plataformas web y herramientas de datos con límites claros y pruebas honestas.">
-  <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0f1e38" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0f1e38">
   <meta property="og:title" content="Brihan Shuan Milla — Desarrollador y analista de datos">
   <meta property="og:description" content="Agentes de IA, plataformas web y herramientas de datos.">
   <meta property="og:type" content="website">
@@ -36,22 +35,26 @@
         <span class="brand-text">B. Shuan</span>
       </a>
 
-      <nav class="site-nav" aria-label="Principal">
-        <ul role="list">
-          <li><a href="#work">Proyectos</a></li>
-          <li><a href="#about">Perfil</a></li>
-          <li><a href="#stack">Stack</a></li>
-          <li><a href="#contact">Contacto</a></li>
-        </ul>
-      </nav>
+      <p class="drawing-set">Juego de planos · Rev. 2.0</p>
     </div>
   </header>
+
+  <div class="layout">
+    <nav class="site-nav sheet-index" aria-label="Índice de láminas">
+      <p class="index-title" aria-hidden="true">Índice de láminas</p>
+      <ol role="list">
+        <li><a href="#top"><span class="num" aria-hidden="true">01</span>Presentación</a></li>
+        <li><a href="#work"><span class="num" aria-hidden="true">02</span>Proyectos</a></li>
+        <li><a href="#about"><span class="num" aria-hidden="true">03</span>Perfil</a></li>
+        <li><a href="#stack"><span class="num" aria-hidden="true">04</span>Stack</a></li>
+        <li><a href="#contact"><span class="num" aria-hidden="true">05</span>Contacto</a></li>
+      </ol>
+    </nav>
 
   <main id="main">
     <section id="top" class="hero" tabindex="-1" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow hero-rise" style="--i: 0">Lámina 01 — Desarrollador y analista de datos</p>
-        <div class="dimension hero-rise" style="--i: 1" aria-hidden="true"><span>Escala 1 : 1</span></div>
         <h1 id="hero-title" class="hero-rise" style="--i: 1">Brihan <span class="h1-alt">Shuan</span></h1>
         <p class="hero-lede hero-rise" style="--i: 2">
           Diseño y construyo software con muros de carga: límites claros, pruebas honestas y código que sigue siendo fácil de cambiar mucho después del lanzamiento.
@@ -61,12 +64,6 @@
           <a class="button" href="#contact">Contacto</a>
         </p>
 
-        <dl class="title-block hero-rise" style="--i: 4">
-          <div><dt>Enfoque</dt><dd>Arquitectura limpia y hexagonal</dd></div>
-          <div><dt>Grado</dt><dd>Bachiller en Ingeniería de Sistemas e Informática · UNASAM, 2025</dd></div>
-          <div><dt>Ubicación</dt><dd>Huaraz, Perú</dd></div>
-          <div><dt>Actualmente</dt><dd><span class="status-dot" aria-hidden="true"></span>Analista de datos en Terranova Trading</dd></div>
-        </dl>
       </div>
 
       <figure class="hero-figure hero-rise" style="--i: 2">
@@ -102,6 +99,15 @@
         <figcaption><span>Fig. 01</span> Puertos y adaptadores. Las dependencias apuntan hacia adentro, así el núcleo nunca sabe qué framework lo está llamando.</figcaption>
       </figure>
     </section>
+
+    <dl class="title-block reveal" aria-label="Cajetín del plano">
+      <div><dt>Proyecto</dt><dd>Portafolio personal</dd></div>
+      <div><dt>Autor</dt><dd>Brihan Shuan Milla</dd></div>
+      <div><dt>Grado</dt><dd>Bachiller · UNASAM 2025</dd></div>
+      <div><dt>Actualmente</dt><dd>Analista de datos · Terranova Trading</dd></div>
+      <div><dt>Ubicación</dt><dd>Huaraz, Perú</dd></div>
+      <div><dt>Lámina</dt><dd class="is-accent">01 / 05</dd></div>
+    </dl>
 
     <section id="work" class="sheet" tabindex="-1" aria-labelledby="work-title">
       <div class="sheet-head" aria-hidden="true">
@@ -144,6 +150,9 @@
                 <li>TypeScript</li><li>Node.js</li><li>Next.js</li><li>Prisma</li><li>PostgreSQL</li><li>OpenRouter</li><li>Docker</li><li>Azure</li>
               </ul>
             </div>
+            <footer>
+              <a href="arquitectura/agente-reclutamiento.html">Ver arquitectura<span class="visually-hidden"> de Agente de reclutamiento</span> <span aria-hidden="true">→</span></a>
+            </footer>
           </article>
         </li>
 
@@ -182,6 +191,9 @@
                 <li>Electron</li><li>React</li><li>TypeScript</li><li>MCP</li><li>Claude Agent SDK</li><li>Vitest</li>
               </ul>
             </div>
+            <footer>
+              <a href="arquitectura/kortex.html">Ver arquitectura<span class="visually-hidden"> de Kortex</span> <span aria-hidden="true">→</span></a>
+            </footer>
           </article>
         </li>
 
@@ -215,6 +227,9 @@
                 <li>Python</li><li>FastAPI</li><li>pandas</li><li>Docker</li>
               </ul>
             </div>
+            <footer>
+              <a href="arquitectura/dataflow.html">Ver arquitectura<span class="visually-hidden"> de DataFlow</span> <span aria-hidden="true">→</span></a>
+            </footer>
           </article>
         </li>
 
@@ -242,6 +257,9 @@
                 <li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Stripe</li><li>Culqi</li><li>Tailwind</li>
               </ul>
             </div>
+            <footer>
+              <a href="arquitectura/huaraz-adventure.html">Ver arquitectura<span class="visually-hidden"> de Huaraz Adventure</span> <span aria-hidden="true">→</span></a>
+            </footer>
           </article>
         </li>
 
@@ -273,6 +291,9 @@
                 <li>TypeScript</li><li>Node.js</li><li>Baileys</li><li>SQLite</li><li>Vitest</li>
               </ul>
             </div>
+            <footer>
+              <a href="arquitectura/nucleo-agente.html">Ver arquitectura<span class="visually-hidden"> de Núcleo de agente de WhatsApp</span> <span aria-hidden="true">→</span></a>
+            </footer>
           </article>
         </li>
 
@@ -313,6 +334,9 @@
                 <li>JavaScript</li><li>Web Audio API</li><li>Canvas</li>
               </ul>
             </div>
+            <footer>
+              <a href="arquitectura/espectro-audio.html">Ver arquitectura<span class="visually-hidden"> de Espectro de Audio</span> <span aria-hidden="true">→</span></a>
+            </footer>
           </article>
         </li>
       </ul>
@@ -436,6 +460,7 @@
       </div>
     </section>
   </main>
+  </div>
 
   <footer class="site-footer">
     <div class="footer-block">
