@@ -248,50 +248,5 @@ export const PROYECTOS = [
       ['3', 'adaptadores de modelo'],
     ],
     capturas: ['[Captura: panel local de administración]'],
-  },
-  {
-    slug: 'espectro-audio',
-    nombre: 'Espectro de Audio',
-    tipo: 'Experimento web',
-    resumen:
-      'Un visualizador de audio en tiempo real que lee un archivo, el micrófono o el audio del sistema y dibuja su espectro en varios estilos. Sin dependencias.',
-    ficha: [
-      ROL,
-      PERIODO,
-      { label: 'Plataforma', value: 'Navegador' },
-      { label: 'Dependencias', value: 'Ninguna' },
-    ],
-    stack: [
-      ['javascript', 'JavaScript'],
-      ['audio', 'Web Audio API'],
-      ['easel', 'Canvas'],
-    ],
-    problema: {
-      kicker: 'El reto',
-      titulo: 'Ver el sonido en tiempo real, venga de donde venga',
-      texto: 'Mostrar el espectro de un archivo, del micrófono o del audio del sistema, cuadro a cuadro y en varios estilos visuales.',
-    },
-    solucion: {
-      titulo: 'Un solo analizador y un bucle de dibujo',
-      texto:
-        'Las tres fuentes se conectan a un único analizador de Web Audio, y un bucle de animación dibuja el espectro en Canvas con el estilo elegido.',
-    },
-    arquitectura:
-      'Tres fuentes de audio —archivo, micrófono y audio del sistema— llegan a un único AnalyserNode (fftSize 256, 128 bandas). Un bucle requestAnimationFrame lo lee en cada cuadro y un switch reparte el dibujo entre las funciones de cada estilo.',
-    flujo: {
-      titulo: 'Del sonido a la imagen',
-      pasos: ['Fuente de audio', 'AnalyserNode', 'requestAnimationFrame', 'Estilo de dibujo', 'Canvas'],
-    },
-    decisiones: [
-      ['Sin dependencias', 'Solo APIs del navegador: Web Audio para analizar y Canvas 2D para dibujar.'],
-      ['Un analizador para todo', 'Archivo, micrófono y audio del sistema pasan por el mismo AnalyserNode.'],
-      ['Nítido en cualquier pantalla', 'El Canvas se ajusta a la densidad de píxeles del dispositivo.'],
-    ],
-    cifras: [
-      ['128', 'bandas de frecuencia'],
-      ['3', 'fuentes de audio'],
-      ['0', 'dependencias'],
-    ],
-    capturas: ['[Captura o GIF: el visualizador en funcionamiento]'],
-  },
+  }
 ];
