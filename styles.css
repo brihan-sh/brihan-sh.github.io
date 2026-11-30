@@ -1101,13 +1101,11 @@ html:has(body.case-page) {
   color: var(--ink-soft);
 }
 
+/* As many columns as cells fit: 2 cells span the row, 4 share it */
 .case-ficha {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
   max-inline-size: none;
   margin: 0;
-
-  @media (width >= 48rem) {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
 }
 
 /* Placeholders the author still has to fill in */

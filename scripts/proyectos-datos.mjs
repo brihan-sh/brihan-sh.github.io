@@ -1,6 +1,8 @@
 // Content of the project pages (Spanish copy shown on the site).
 // Every fact here comes from the project's own code or README.
-// Fields marked `todo: true` are placeholders only the author can fill in.
+// Fields marked `todo: true` and texts starting with "[" are placeholders only the
+// author can fill in; they are hidden unless the generator runs with --borrador.
+// To show the "Qué aprendí" section, add `aprendizaje: '...'` to a project.
 //
 // After editing, regenerate the pages with:  node scripts/generar-proyectos.mjs
 
